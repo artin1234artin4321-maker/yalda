@@ -1,0 +1,222 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>درخت آرزوها</title>
+<meta name="claude:search" content="سایت فانتزی درخت کریسمس آرزوها با برف، تکان‌خوردن درخت، روزشمار تا ۳۰ آذر ساعت ۱۰ شب. هر کسی با یک نام یکتا آرزویی می‌نویسد و برایش قفل می‌گذارد. قفل‌ها سر ساعت مقرر می‌شکنند و آرزوها با رمز قابل خواندن می‌شوند. آرزوهای خوانده‌نشده طلایی و خوانده‌شده بی‌رنگ هستند.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><style>:root{--bg1:#0b1033;--bg2:#2a1450;--gold:#ffd86b;--ink:#f3ecff}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:Vazirmatn,Tahoma,sans-serif;direction:rtl;color:var(--ink);background:radial-gradient(ellipse at 50% 100%,#3b1d6e,var(--bg1) 70%);overflow-x:hidden;min-height:100vh;padding-top:env(safe-area-inset-top,0)}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+header{position:relative;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;flex-wrap:wrap}
+h1{margin:0;font-size:1.2rem;color:var(--gold);text-shadow:0 0 12px #ffb84d}
+button,input{font:inherit;border-radius:10px;border:1px solid #ffffff40;background:#ffffff18;color:var(--ink);padding:7px 10px}
+input::placeholder{color:#cbbcf0aa}
+button{cursor:pointer;background:linear-gradient(#ffd86b,#e8a63a);color:#2a1450;border:0;font-weight:700}
+button:disabled{opacity:.5;cursor:not-allowed}
+.modal{position:fixed;inset:0;z-index:20;background:#000a;display:none;align-items:center;justify-content:center}
+.modal.on{display:flex}
+.card{background:#1d1347;border:1px solid #ffd86b66;border-radius:18px;padding:20px;width:min(92vw,360px);display:grid;gap:10px;box-shadow:0 0 40px #ffb84d44}
+.msg{min-height:1.2em;color:#ff9fb2;font-size:.85rem}
+#count{position:relative;z-index:5;text-align:center;margin:6px 0}
+#count .t{display:flex;justify-content:center;gap:10px;direction:ltr}
+.u{background:#ffffff14;border:1px solid #ffd86b55;border-radius:14px;padding:8px 12px;min-width:64px}
+.u b{display:block;font-size:1.6rem;color:var(--gold)}.u i{font-style:normal;font-size:.75rem}
+main{position:relative;z-index:4;display:flex;flex-direction:column;align-items:center}
+#tree{width:min(98vw,720px)!important;height:auto;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite;filter:drop-shadow(0 0 35px #7cffb26a)!important}
+@keyframes sway{50%{transform:rotate(1.6deg)}0%,100%{transform:rotate(-1.6deg)}}
+.orn{cursor:pointer;animation:swing 3.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+.orn:nth-child(2n){animation-delay:-1s}.orn:nth-child(3n){animation-delay:-2s}
+@keyframes swing{50%{transform:rotate(9deg)}0%,100%{transform:rotate(-9deg)}}
+.star{animation:tw 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes tw{50%{transform:scale(1.25);opacity:.8}}
+#wish{position:relative;z-index:5;display:flex;gap:8px;width:min(92vw,560px);margin:10px 0;flex-wrap:wrap;justify-content:center}
+#wish input{flex:1;min-width:120px}
+#note{position:relative;z-index:5;max-width:90vw;text-align:center;font-size:.9rem;min-height:1.4em;color:#e6d9ff;padding-bottom:30px}
+.in{transform-box:fill-box;transform-origin:50% 0}
+.new .in{animation:drop .9s cubic-bezier(.2,1.4,.4,1)}
+@keyframes drop{from{transform:translateY(-24px) scale(.1);opacity:0}to{transform:none;opacity:1}}
+.flash{transform-box:fill-box;transform-origin:center;animation:fl 1.2s ease-out forwards}
+@keyframes fl{0%{transform:scale(0);opacity:0}40%{transform:scale(6);opacity:1}100%{transform:scale(1.4);opacity:0}}
+.lt{animation:tw 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+#fal .card{width:min(94vw,420px);text-align:center;max-height:90vh;overflow:auto}
+#bt{font-size:1.05rem;color:var(--gold);line-height:2;border:1px solid #ffd86b44;border-radius:12px;padding:8px}
+#mn,#vd{font-size:.92rem;line-height:1.8}#vd{color:#9dffcb}#wt2{font-size:1.05rem;word-break:break-word}
+.sm{font-size:.7rem;color:#bba9e8}
+#note.bad{color:#ff2442;font-size:1.4rem;font-weight:800;text-shadow:0 0 14px #ff2442}
+.lockbox{display:grid;gap:8px;justify-items:stretch;width:100%;margin:6px 0}
+.lockbox input{width:100%;text-align:center;font-size:1rem;padding:12px;background:#0e0930;border:2px solid #ffd86b88;border-radius:12px}
+.lockbox input:focus{outline:none;border-color:#ffd86b;box-shadow:0 0 12px #ffd86b55}
+.lockbtn{width:100%;padding:12px;font-size:1rem}
+#lbd{position:fixed;top:calc(env(safe-area-inset-top,0px) + 64px);right:8px;z-index:6;background:#1d1347d9;border:1px solid #ffd86b66;border-radius:12px;padding:8px 10px;font-size:.78rem;min-width:130px;max-width:46vw;line-height:1.7;cursor:pointer}
+@media(min-width:1000px){h1{font-size:1.6rem}header{padding:14px 28px}#count .t{gap:16px}.u{min-width:84px;padding:10px 16px}.u b{font-size:2.1rem}#lbd{font-size:.95rem;min-width:190px;right:24px}}
+@media(max-width:600px){h1{font-size:1rem}header{padding:8px 10px}#count .t{gap:6px}.u{min-width:56px;padding:6px 8px}.u b{font-size:1.25rem}#tree{width:100vw!important}#wish{width:94vw}#note{font-size:.85rem}#lbd{top:calc(env(safe-area-inset-top,0px) + 8px);right:auto;left:8px;min-width:0;max-width:60vw;font-size:.72rem;padding:5px 8px;opacity:.95}#lbl{display:none}#lbd.open #lbl{display:block}#lbd b::after{content:" ▾"}}
+.glint .in{animation:gl 1.4s ease-in-out infinite}
+@keyframes gl{50%{filter:drop-shadow(0 0 10px #fff2a0) brightness(1.3)}}
+#bd{display:grid;gap:10px}#bd[hidden]{display:none}
+#envx{display:none;position:relative;width:130px;height:84px;margin:50px auto 20px;background:#ffd24a;border:2px solid #fff2a0;border-radius:6px;box-shadow:0 0 30px #ffd24a99}
+#envx.on{display:block}
+#envx .fl{position:absolute;left:0;top:0;width:100%;height:54px;background:#f0b023;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;animation:fo .9s .2s forwards;z-index:3}
+@keyframes fo{to{transform:rotateX(180deg)}}
+#envx .lt2{position:absolute;left:12px;right:12px;bottom:8px;height:62px;background:#fffdf0;border-radius:4px;opacity:0;animation:up 1.1s 1.1s forwards;z-index:1}
+@keyframes up{0%{opacity:0}20%{opacity:1}100%{opacity:1;transform:translateY(-80px)}}
+#pwmodal .card{display:grid;gap:12px}
+#pwmodal input{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+#pwmodal button{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+</style></head><body>
+<canvas id="snow"></canvas>
+<header><h1>🎄 درخت آرزوها</h1></header>
+<div id="count"><div>تا ۳۰ آذر، ساعت ۱۰ شب</div><div class="t" id="tm"></div></div>
+<main><svg id="tree" viewBox="0 0 600 790"></svg>
+<div id="wish"><input id="wname" maxlength="30" placeholder="اسمت چیه؟"><input id="wt" maxlength="140" placeholder="آرزوت رو بنویس…"><input id="wpw" type="password" maxlength="40" placeholder="قفل آرزو (رمز دلخواه)"><button id="add">قفلش کن و آویزون کن 🔒</button></div>
+<div id="note">یه اسم، یه آرزو، یه قفل. قفل‌ها ۳۰ آذر ساعت ۱۰ شب می‌شکنن ✨</div></main>
+<div id="lbd"><b>🏆 لیدربرد لایک‌ها</b><div id="lbl"></div></div>
+
+<div class="modal" id="fal"><div class="card"><div id="envx"><i class="fl"></i><i class="lt2"></i></div><div id="bd"><h3 style="margin:0" id="wtitle">📜 آرزو</h3><div id="wt2"></div><div id="bt"></div><div id="mn"></div><div id="vd"></div><button id="lk" hidden></button><div class="sm">فال حافظ برای سرگرمیه 🌹</div></div><button id="fx2">باشه</button></div></div>
+
+<div class="modal" id="pwmodal"><div class="card" style="width:min(94vw,380px)"><h3 style="margin:0;color:#ffd86b">🔒 قفل آرزو</h3><div id="pwwho" style="font-size:.9rem;color:#e6d9ff"></div><input id="askpw" type="password" maxlength="40" placeholder="رمز قفل رو وارد کن" autocomplete="off" style="width:100%;padding:14px;font-size:1.1rem;text-align:center;background:#0e0930;border:2px solid #ffd86b;border-radius:12px;color:#fff"><button id="askbtn" style="width:100%;padding:14px;font-size:1.05rem">🔓 باز کن</button><div class="msg" id="lmsg"></div><button class="ghost" id="pwcancel" style="width:100%;padding:10px">بستن</button></div></div>
+
+<script type="module">import {initializeApp} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import {getFirestore,doc,setDoc,collection,onSnapshot,query,where,getDocs} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+const app=initializeApp({apiKey:"AIzaSyDWfEDbPzcbrfIANC9AYfLcxPNeTocbn7k",authDomain:"shab-yalda.firebaseapp.com",projectId:"shab-yalda",storageBucket:"shab-yalda.firebasestorage.app",messagingSenderId:"577684737460",appId:"1:577684737460:web:7dfd124578f62f76fdb6e1"});
+const fs=getFirestore(app);
+const T=new Date("2026-12-21T22:00:00+03:30").getTime();
+const $=id=>document.getElementById(id),P=n=>String(n).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+let all=[],W={},LK=[],NM={},READ=new Set(),hold=null,fresh=null,wg=Date.now()>=T;
+const ENV=["#fff4d6","#ffd9e0","#d9ecff","#e6dcff","#d9ffe9"];
+const V=["فعلاً زوده؛ آرزوت دیرتر می‌رسه، ولی ناامید نشو 🕰️","نیمه‌روشن؛ آرزوت شدنیه ولی باید صبور باشی و تلاش کنی 🌙","فال خوبیه؛ این آرزو به احتمال زیاد محقق می‌شه ✨"];
+const F=[
+["الا یا ایها الساقی ادر کأساً و ناولها","که عشق آسان نمود اول ولی افتاد مشکل‌ها","راه آرزو اول آسون به نظر می‌رسه ولی سختی‌هایی داره؛ پایدار بمون.",1],
+["یوسف گمگشته بازآید به کنعان غم مخور","کلبه احزان شود روزی گلستان غم مخور","چیزی که از دست دادی یا دیر رسیده، برمی‌گرده؛ روزهای سخت تموم می‌شن.",2],
+["دوش وقت سحر از غصه نجاتم دادند","وندر آن ظلمت شب آب حیاتم دادند","بعد از شب تاریک، نجات و خبر خوش در راهه.",2],
+["سال‌ها دل طلب جام جم از ما می‌کرد","وآنچه خود داشت ز بیگانه تمنا می‌کرد","چیزی که دنبالشی شاید همین حالا پیش خودته؛ به توانایی خودت اعتماد کن.",1],
+["مژده ای دل که مسیحا نفسی می‌آید","که ز انفاس خوشش بوی کسی می‌آید","مژده! خبر خوب و کسی که کمکت کنه نزدیکه.",2],
+["گفتم غم تو دارم گفتا غمت سر آید","گفتم که ماه من شو گفتا اگر برآید","جواب مشروطه‌ست؛ اگه شرایط جور بشه شدنیه، ولی هنوز قطعی نیست.",1],
+["طالع اگر مدد دهد دامنش آورم به کف","گر بکشم زهی طرب ور بکشد زهی شرف","اگه شانس و جرئت کنار هم بیاد پای آرزوت بایست؛ ارزشش رو داره.",2],
+["دل می‌رود ز دستم صاحبدلان خدا را","دردا که راز پنهان خواهد شد آشکارا","عجله و بی‌قراری نکن و راز آرزوت رو فعلاً پیش خودت نگه دار تا زمانش برسه.",0],
+["روزه یک سو شد و عید آمد و دل‌ها برخاست","می ز خمخانه به جوش آمد و می‌باید خواست","روزهای سخت تموم شد و وقت شادیه؛ آرزوت به جشن می‌رسه.",2],
+["شب وصل است و طی شد نامه هجر","سلام فیه حتی مطلع الفجر","دوره دوری و انتظار تموم شده؛ به دیدار و رسیدن نزدیکی.",2],
+["اگر آن ترک شیرازی به دست آرد دل ما را","به خال هندویش بخشم سمرقند و بخارا را","اگه چیزی ارزشمند باشه همه‌چیز رو براش می‌دی؛ آرزوی دلت ارزش دنبال کردن داره.",2],
+["دل سراپرده محبت اوست","دیده آیینه‌دار طلعت اوست","آرزوی پاک از دل میاد و دیر یا زود نتیجه می‌ده؛ دلت رو صاف نگه دار.",2],
+["در ازل پرتو حسنت ز تجلی دم زد","عشق پیدا شد و آتش به همه عالم زد","این آرزو ریشه‌دار و سرنوشتیه؛ شور و عشقت راه رو باز می‌کنه.",2],
+["حاصل کارگه کون و مکان این همه نیست","باده پیش آر که اسباب جهان این همه نیست","دنیا همین‌قدر نیست و زیاد گره نزن؛ آروم باش تا آرزو سر وقتش برسه.",1],
+["ز در درآ و شبستان ما منور کن","هوای مجلس روحانیان معطر کن","یه مهمون خوب و خبر خوش داره می‌رسه؛ در رو باز کن.",2],
+["چو بشنوی سخن اهل دل مگو که خطاست","سخن شناس نه‌ای جان من خطا اینجاست","مراقب حرف و قضاوت عجولانه باش؛ فعلاً زمان صبر و گوش‌دادنه.",0],
+["بیا تا گل برافشانیم و می در ساغر اندازیم","فلک را سقف بشکافیم و طرحی نو دراندازیم","وقت شروع تازه‌ست؛ جرئت کن و نقشه‌ی نو بریز، آرزوت شدنیه.",2],
+["ما ز یاران چشم یاری داشتیم","خود غلط بود آنچه می‌پنداشتیم","زیاد به کمک دیگران تکیه نکن؛ خودت باید پا پیش بذاری.",0],
+["کشتی شکستگانیم ای باد شرطه برخیز","باشد که بازبینیم دیدار آشنا را","بعد از سختی، امید به دیدار و رسیدن هست؛ باد موافق در راهه.",1],
+["آن که رخسار تو را رنگ گل و نسرین داد","صبر و آرام تواند به من مسکین داد","همون که آرزو رو داده می‌تونه صبر و راهش رو هم بده؛ صبور باش.",1]];
+/* برف */
+(()=>{const c=$("snow"),x=c.getContext("2d");let W,H,f=[];
+const rs=()=>{W=c.width=innerWidth;H=c.height=innerHeight};rs();addEventListener("resize",rs);
+for(let i=0;i<120;i++)f.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.6+.8,s:Math.random()+.4,d:Math.random()*6});
+(function a(){x.clearRect(0,0,W,H);x.fillStyle="#fff";x.beginPath();
+for(const p of f){p.y+=p.s;p.d+=.02;p.x+=Math.sin(p.d)*.6;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.moveTo(p.x,p.y);x.arc(p.x,p.y,p.r,0,7)}
+x.globalAlpha=.85;x.fill();requestAnimationFrame(a)})()})();
+/* روزشمار */
+function tick(){let d=T-Date.now();
+if(d<=0){if(!wg){wg=true;draw()}$("count").innerHTML="<h2 style='color:#ffd86b'>🎄 قفل‌ها شکستن ✨ روی پاکت بزن و آرزو رو باز کن<\/h2>";return}
+const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60],l=["روز","ساعت","دقیقه","ثانیه"];
+$("tm").innerHTML=v.map((n,i)=>`<div class=u><b>${P(n)}<\/b><i>${l[i]}</i><\/div>`).join("")}
+tick();setInterval(tick,1000);
+/* درخت */
+const NS="http://www.w3.org/2000/svg",tr=$("tree");
+const TI=[[70,260,115],[165,410,170],[285,545,225],[400,680,285]];
+function tier([ay,by,hw]){let d=`M300 ${ay} L${300+hw} ${by}`;const n=7,s=2*hw/n;for(let i=1;i<=n;i++){const x=300+hw-s*i;d+=` Q${x+s/2} ${by+26} ${x} ${by}`}return d+"Z"}
+function build(){let h=`<defs><linearGradient id=gh x1=0 x2=1><stop offset=0 stop-color="#06402c"/><stop offset=.4 stop-color="#1fae6e"/><stop offset=.65 stop-color="#0f7a4d"/><stop offset=1 stop-color="#05311f"/><\/linearGradient>
+<linearGradient id=tk x1=0 x2=1><stop offset=0 stop-color="#4a2a14"/><stop offset=.5 stop-color="#9a6234"/><stop offset=1 stop-color="#3d2210"/><\/linearGradient>
+<radialGradient id=gl><stop offset=0 stop-color="#fff"/><stop offset=.3 stop-color="#ffe28a"/><stop offset=1 stop-color="#ffb84d00"/><\/radialGradient>
+<filter id=bl><feGaussianBlur stdDeviation=3.5/><\/filter><\/defs><ellipse cx=300 cy=770 rx=250 ry=16 fill="#ffffff22"/>
+<rect x=268 y=670 width=64 height=100 rx=8 fill="url(#tk)"/>`;
+for(const t of TI.slice().reverse()){h+=`<path d="${tier(t)}" fill="url(#gh)" stroke="#031f14" stroke-width="2"/>`}
+const cols=["#ff5d73","#ffd86b","#6bd5ff","#b78bff","#7cffb2"];let k=0;
+for(const [ay,by,hw] of TI){const n=7,s=2*hw/n;
+for(let i=0;i<=n;i++){const x=300-hw+s*i;h+=`<circle class=lt cx=${x} cy=${by+13} r=4.5 fill="${cols[k%5]}" style="animation-delay:${-(k%7)*.3}s"/>`;k++}
+for(const sg of [-1,1])for(const q of[.35,.6,.85])h+=`<ellipse cx=${300+sg*hw*q} cy=${ay+(by-ay)*q-6} rx=16 ry=5 fill="#fff" opacity=.85 />`}
+h+=`<g class=star><circle cx=300 cy=52 r=34 fill="url(#gl)"/><polygon points="300,18 308,42 334,42 313,57 321,82 300,67 279,82 287,57 266,42 292,42" fill="#ffd86b" stroke="#fff3b0"/><\/g><g id=orns><\/g><g id=fx><\/g>`;
+tr.innerHTML=h}build();
+function spot(){const y=130+Math.random()*500,hw=30+(y-100)/560*255;return{x:Math.round(300+(Math.random()*2-1)*hw*.78),y:Math.round(y)}}
+function draw(){const g=$("orns");g.innerHTML="";all.forEach(o=>{if(o.k===hold)return;const e=document.createElementNS(NS,"g");const gd=Date.now()>=T,rd=READ.has(o.k);
+e.setAttribute("class","orn"+(o.k===fresh?" new":"")+(gd&&!rd?" glint":""));
+const c=gd?(rd?"#b8b8c8":"#ffd24a"):ENV[o.c%5],sk=gd?(rd?"#d0d0e0":"#fff2a0"):"#e8b85a";
+e.innerHTML=`<g class=in><line x1=${o.x} y1=${o.y} x2=${o.x} y2=${o.y+28} stroke="#ffe9a8" stroke-width="1.5" /><circle cx=${o.x} cy=${o.y} r=2.5 fill="#ffd86b"/><rect x=${o.x-17} y=${o.y+28} width=34 height=24 rx=3 fill="${c}" stroke="${sk}"/><polygon points="${o.x-17},${o.y+28} ${o.x+17},${o.y+28} ${o.x},${o.y+43}" fill="${c}" stroke="${sk}" style="filter:brightness(.93)"/><circle cx=${o.x} cy=${o.y+43} r=3.8 fill="#e0405a"/><\/g>`;
+e.onclick=()=>open(o);g.appendChild(e)})}
+/* باز کردن پاکت */
+let cur=null;
+async function open(o){cur=o;const gd=Date.now()>=T;
+$("wt2").textContent="";$("bt").hidden=$("mn").hidden=$("vd").hidden=true;$("lk").hidden=true;
+$("wtitle").textContent="📜 "+(o.n||"آرزوی ناشناس");
+if(!gd){$("bd").hidden=false;$("envx").className="";$("fal").className="modal on";
+$("wt2").textContent="🔒 این آرزو تا ۳۰ آذر ساعت ۱۰ شب قفله. سر ساعت قفل‌ها می‌شکنن.";return}
+const seen=READ.has(o.k);
+$("bd").hidden=!seen;$("envx").className="on";$("fal").className="modal on";
+if(seen){setTimeout(()=>{$("envx").className="";$("bd").hidden=false},1200)}
+$("pwwho").textContent="آرزوی "+(o.n||"ناشناس");
+$("askpw").value="";$("askpw").disabled=false;$("askbtn").disabled=false;
+$("lmsg").textContent="";
+$("pwmodal").className="modal on";
+setTimeout(()=>$("askpw").focus(),100);
+const saved=localStorage.getItem("wpw_"+nmKey());
+if(saved){$("askpw").value=saved}
+const my=LK.find(l=>l.id===nmKey());
+const lk=$("lk");lk.hidden=false;const dn=my&&my.k===o.k;
+lk.textContent=dn?"❤️ لایکش کردی":"🤍 لایک";lk.disabled=dn;
+lk.onclick=async()=>{try{await setDoc(doc(fs,"likes",nmKey()),{k:o.k,to:o.n||"ناشناس"});lk.textContent="❤️ لایک شد";lk.disabled=true}catch(e){lk.textContent="لایک ثبت نشد"}}
+}
+function nmKey(){const n=localStorage.getItem("myName")||"anon";return n.toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]/g,"").slice(0,40)||"anon"}
+$("askbtn").onclick=async()=>{if(!cur)return;const pw=$("askpw").value;if(!pw){$("lmsg").textContent="رمز رو وارد کن";return}
+$("lmsg").textContent="…";$("askbtn").disabled=true;
+try{const obj=await openWish(pw,(cur.n||"")+"",cur.e);
+$("wt2").textContent=(cur.n?cur.n+": ":"")+obj.t;
+if(obj.f!=null){const z=F[obj.f];$("bt").textContent=z[0]+" … "+z[1];$("mn").textContent="معنی: "+z[2];$("vd").textContent="تعبیر آرزوت: "+V[z[3]]}
+$("pwmodal").className="modal";$("bd").hidden=false;$("envx").className="";
+try{await setDoc(doc(fs,"reads",nmKey()+"_"+cur.k),{k:cur.k,n:nmKey()})}catch(e){}
+READ.add(cur.k);draw()}
+catch(e){$("lmsg").textContent="❌ رمز اشتباهه یا قفل هنوز باز نشده"}
+$("askbtn").disabled=false};
+$("pwcancel").onclick=()=>{$("pwmodal").className="modal";$("askpw").value="";$("lmsg").textContent=""};
+$("fx2").onclick=()=>{$("fal").className="modal";$("envx").className="";$("bd").hidden=false};
+/* رمزنگاری */
+const enc=new TextEncoder(),dec=new TextDecoder();
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const saltFor=name=>enc.encode("yalda-wish:"+name.toLowerCase());
+async function deriveKey(pw,name){const k=await crypto.subtle.importKey("raw",enc.encode(pw),"PBKDF2",false,["deriveKey"]);
+return crypto.subtle.deriveKey({name:"PBKDF2",salt:saltFor(name),iterations:150000,hash:"SHA-256"},k,{name:"AES-GCM",length:256},false,["encrypt","decrypt"])}
+async function sealWish(pw,name,obj){const key=await deriveKey(pw,name);const iv=crypto.getRandomValues(new Uint8Array(12));
+const ct=await crypto.subtle.encrypt({name:"AES-GCM",iv},key,enc.encode(JSON.stringify(obj)));
+return{i:b64(iv),c:b64(ct)}}
+async function openWish(pw,name,e){const key=await deriveKey(pw,name);const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:ub(e.i)},key,ub(e.c));
+return JSON.parse(dec.decode(pt))}
+/* ثبت آرزو */
+$("add").onclick=async()=>{const name=$("wname").value.trim().replace(/\s+/g," "),t=$("wt").value.trim(),pw=$("wpw").value;
+const nt=$("note");
+if(!name){nt.textContent="اسمت رو وارد کن";nt.classList.add("bad");setTimeout(()=>nt.classList.remove("bad"),1000);return}
+if(name.length<2){nt.textContent="اسم باید حداقل ۲ حرف باشه";nt.classList.add("bad");setTimeout(()=>nt.classList.remove("bad"),1000);return}
+if(!t){nt.textContent="آرزوت رو بنویس";nt.classList.add("bad");setTimeout(()=>nt.classList.remove("bad"),1000);return}
+if(pw.length<4){nt.textContent="رمز قفل باید حداقل ۴ حرف باشه";nt.classList.add("bad");setTimeout(()=>nt.classList.remove("bad"),1000);return}
+$("add").disabled=true;
+let k=null;
+try{
+const qn=query(collection(fs,"wishes"),where("nameLower","==",name.toLowerCase()));
+const snap=await getDocs(qn);
+if(!snap.empty){nt.textContent="❌ این اسم قبلاً آرزو گذاشته! یه اسم دیگه انتخاب کن";nt.classList.add("bad");setTimeout(()=>nt.classList.remove("bad"),1600);$("add").disabled=false;return}
+k=crypto.randomUUID();const p=spot(),c=Math.floor(Math.random()*5),f=Math.floor(Math.random()*F.length);
+const e=await sealWish(pw,name,{t,f});
+hold=k;all=[...all,{k,u:k,...p,c,e,n:name,nameLower:name.toLowerCase()}];
+await setDoc(doc(fs,"wishes",k),{n:name,nameLower:name.toLowerCase(),c,f,uid:k});
+await setDoc(doc(fs,"ornaments",k),{n:name,nameLower:name.toLowerCase(),uid:k,x:p.x,y:p.y,c,e});
+localStorage.setItem("myName",name);localStorage.setItem("wpw_"+nmKey(),pw);
+$("wname").value=$("wt").value=$("wpw").value="";
+draw();
+const fx=document.createElementNS(NS,"circle");fx.setAttribute("class","flash");fx.setAttribute("cx",p.x);fx.setAttribute("cy",p.y);fx.setAttribute("r",9);fx.setAttribute("fill","url(#gl)");$("fx").appendChild(fx);
+setTimeout(()=>{hold=null;fresh=k;fx.remove();draw()},1100);
+setTimeout(()=>{fresh=null;nt.textContent="✅ آرزوت قفل شد و روی درخت آویزون شد! سر ساعت مقرر بازش کن 🎄"},2300)
+}catch(x){if(k)all=all.filter(o=>o.k!==k);hold=null;nt.textContent="❌ ثبت نشد: "+(x.code||x.message||"خطا");nt.classList.add("bad");setTimeout(()=>nt.classList.remove("bad"),1600);draw()}
+$("add").disabled=false};
+/* دیتابیس */
+onSnapshot(collection(fs,"ornaments"),s=>{all=s.docs.map(d=>({...d.data(),k:d.id}));draw()},()=>{});
+onSnapshot(collection(fs,"reads"),s=>{READ=new Set(s.docs.map(d=>d.data().k));draw()},()=>{});
+onSnapshot(collection(fs,"likes"),s=>{LK=s.docs.map(d=>({id:d.id,...d.data()}));lb()},()=>{});
+function lb(){const c={};LK.forEach(l=>{if(l.to)c[l.to]=(c[l.to]||0)+1});const r=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,5),b=$("lbl");b.innerHTML="";
+if(!r.length){b.textContent="هنوز لایکی نیست";return}
+r.forEach(([u,n],i)=>{const d=document.createElement("div");d.textContent=["🥇","🥈","🥉","۴.","۵."][i]+" "+u+" — "+P(n)+" ❤️";b.appendChild(d)})}
+lb();
+$("lbd").onclick=()=>$("lbd").classList.toggle("open");
+try{const sn=localStorage.getItem("myName");if(sn)$("wname").value=sn}catch(e){}
+</script></body></html>
